@@ -8,14 +8,16 @@
 Please add your name, affiliation (lab, university) and webpage, if applicable, here. (And by 'likes' we at least partly mean your research...)
 
 ----
+
 <img width="120" align="left" hspace="10" src="https://avatars3.githubusercontent.com/u/12284191?v=3&s=460">
 
 [Sugandha Sharma (Su)](https://sugandhasharma.weebly.com/) <br>
 PhD Candidate, Fiete Lab, MIT <br>
 Likes: brains!!, higher level cognition, hippocampus<br>
 Dislikes: Bureaucracy <br>
-Hobbies: running, hiking, dancing
+Hobbies: running, hiking, dancing <br>
 <br>
+
 ----
 
 
