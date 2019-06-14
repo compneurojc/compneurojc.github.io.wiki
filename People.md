@@ -1,0 +1,52 @@
+# Guest Lecturers
+
+* [Marc Howard](http://sites.bu.edu/tcn/marc-howard/) | Director of the Boston University program in Brain, Behavior and Cognition and the director of Theoretical Cognitive Neuroscience Lab.
+* [Noga Weiss Mosheiff ](https://scholar.google.com/citations?user=YAxIJ0UAAAAJ&hl=en) | Hebrew University, Israel
+
+# Organizers
+
+Please add your name, affiliation (lab, university) and webpage, if applicable, here. (And by 'likes' we at least partly mean your research...)
+
+----
+<img width="120" align="left" hspace="10" src="https://avatars3.githubusercontent.com/u/12284191?v=3&s=460">
+
+[Sugandha Sharma (Su)](https://sugandhasharma.weebly.com/) <br>
+PhD Candidate, Fiete Lab, MIT <br>
+Likes: brains!!, higher level cognition, hippocampus<br>
+Dislikes: Bureaucracy <br>
+Hobbies: running, hiking, dancing
+<br>
+----
+
+
+[Michael Happ] <br> 
+Likes:  <br>
+Dislikes: <br>
+Hobbies: 
+<br>
+
+----
+
+
+# Participants 
+
+Please add your name and webpage, if applicable, here. (And by 'likes' we at least partly mean your research...)
+
+
+----
+
+
+[] <br> 
+Likes:  <br>
+Dislikes: <br>
+Hobbies: 
+<br>
+
+----
+
+
+[] <br> 
+Likes:  <br>
+Dislikes: <br>
+Hobbies: 
+<br>
