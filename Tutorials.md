@@ -1,4 +1,4 @@
-#### June 12, 2019
+#### June 12, 2019: By Sugandha Sharma and Nhat Le
 ## Building large scale neural models with the Nengo neural simulator 
 
 ### Setup Instructions:
