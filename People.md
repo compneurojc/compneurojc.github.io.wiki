@@ -32,8 +32,7 @@ Hobbies:
 
 # Participants 
 
-Please add your name and webpage, if applicable, here. (And by 'likes' we at least partly mean your research...)
-
+Please add your name, affiliation (lab, university) and webpage, if applicable, here. (And by 'likes' we at least partly mean your research...)
 
 ----
 
