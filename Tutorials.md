@@ -21,5 +21,8 @@ If you encounter any issues while using Nengo GUI, please file a bug report [her
 Tutorial slides, and code for a simplified newsome model (a model of context based decision making) can be found [here](https://github.com/compneurojc/compneurojc.github.io/tree/master/tutorials/nengo) .
 
 Paper describing the above newsome model along with the detailed results: [sharma_cogsci2016.pdf](https://mindmodeling.org/cogsci2016/papers/0202/paper0202.pdf).
+
+Nengo Website: [https://www.nengo.ai/](https://www.nengo.ai/). <br>
+Neural Engineering Framework: [summary](http://compneuro.uwaterloo.ca/research/nef.html). <br>
 ***
 
