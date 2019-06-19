@@ -36,7 +36,6 @@ Please add your name, affiliation (lab, university) and webpage, if applicable, 
 
 ----
 
-
 [] <br> 
 Likes:  <br>
 Dislikes: <br>
@@ -46,8 +45,17 @@ Hobbies:
 ----
 
 
+# Faculty 
+
+Please add your name, affiliation (lab, university) and webpage, if applicable, here. (And by 'likes' we partly mean your research.)
+
+----
+
+
 [] <br> 
 Likes:  <br>
 Dislikes: <br>
 Hobbies: 
 <br>
+
+----
