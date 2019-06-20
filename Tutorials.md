@@ -6,13 +6,13 @@ Please bring your laptops with the following installed before coming to the tuto
 
 1. Python (download from https://www.python.org/downloads/). Python versions 3.5 and above are fine.<br>
 2. [Nengo](https://github.com/nengo/nengo) <br>
-* Use "pip install nengo" using the standard python installation system. <br>
-* Once installed, you should be able to "import nengo" in Python. <br>
+* Use `pip install nengo` using the standard python installation system. <br>
+* Once installed, you should be able to `mport nengo` in Python. <br>
 * Nengo's only required dependency is NumPy, and pip should automatically install it when it installs Nengo. However if anything goes wrong, you can manually install NumPy. See instructions here under "Installing NumPy". <br>
 3. [Nengo GUI](https://github.com/nengo/nengo-gui) <br>
 * Use "pip install nengo-gui" using the standard python installation system. <br>
-* Once installed, you should be able to "import nengo_gui" in Python. <br>
-* Nengo gui is accessed through a web browser (Google Chrome recommended). To start the Nengo GUI server, open a command line window and run "nengo".
+* Once installed, you should be able to `import nengo_gui` in Python. <br>
+* Nengo gui is accessed through a web browser (Google Chrome recommended). To start the Nengo GUI server, open a command line window and run `nengo`.
 
 If you encounter any issues while using Nengo GUI, please file a bug report [here](https://github.com/nengo/nengo-gui/issues) (new issue -> bug report).
 
@@ -26,3 +26,12 @@ Nengo Website: [https://www.nengo.ai/](https://www.nengo.ai/). <br>
 Neural Engineering Framework: [summary](http://compneuro.uwaterloo.ca/research/nef.html). <br>
 ***
 
+#### June 12, 2019: By Sugandha Sharma and Nhat Le
+## Backpropagation through time in Recurrent neural networks (vanilla RNNs & LSTMS)
+
+### Setup Instructions:
+Please bring your laptops with the following installed before coming to the tutorial:
+
+1. Jupyter notebook: follow instructions at https://jupyter.org/install to install Jupyter notebook. Note that as mentioned on this page, you can also install both Jupyter notebook and Python using Anaconda.
+1. Python: download from https://www.python.org/downloads/ if you are not installing using Anaconda.
+1. PyTorch: follow instructions at https://pytorch.org/ to install PyTorch. Once installed, you should be able to do `import torch` in Python.
