@@ -26,7 +26,7 @@ Nengo Website: [https://www.nengo.ai/](https://www.nengo.ai/). <br>
 Neural Engineering Framework: [summary](http://compneuro.uwaterloo.ca/research/nef.html). <br>
 ***
 
-#### June 12, 2019: By Sugandha Sharma and Nhat Le
+#### June 26, 2019: By Ben Huh and Jennifer Hu
 ## Backpropagation through time in Recurrent neural networks (vanilla RNNs & LSTMS)
 
 ### Setup Instructions:
