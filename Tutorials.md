@@ -1,3 +1,15 @@
+#### June 26, 2019: By Ben Huh and Jennifer Hu
+## Backpropagation through time in Recurrent neural networks (vanilla RNNs & LSTMS)
+
+### Setup Instructions:
+Please bring your laptops with the following installed before coming to the tutorial:
+
+1. Jupyter notebook: follow instructions at https://jupyter.org/install to install Jupyter notebook. Note that as mentioned on this page, you can also install both Jupyter notebook and Python using Anaconda.
+1. Python: download from https://www.python.org/downloads/ if you are not installing using Anaconda.
+1. PyTorch: follow instructions at https://pytorch.org/ to install PyTorch. Once installed, you should be able to do `import torch` in Python.
+***
+
+
 #### June 12, 2019: By Sugandha Sharma and Nhat Le
 ## Building large scale neural models with the Nengo neural simulator 
 
@@ -26,12 +38,3 @@ Nengo Website: [https://www.nengo.ai/](https://www.nengo.ai/). <br>
 Neural Engineering Framework: [summary](http://compneuro.uwaterloo.ca/research/nef.html). <br>
 ***
 
-#### June 26, 2019: By Ben Huh and Jennifer Hu
-## Backpropagation through time in Recurrent neural networks (vanilla RNNs & LSTMS)
-
-### Setup Instructions:
-Please bring your laptops with the following installed before coming to the tutorial:
-
-1. Jupyter notebook: follow instructions at https://jupyter.org/install to install Jupyter notebook. Note that as mentioned on this page, you can also install both Jupyter notebook and Python using Anaconda.
-1. Python: download from https://www.python.org/downloads/ if you are not installing using Anaconda.
-1. PyTorch: follow instructions at https://pytorch.org/ to install PyTorch. Once installed, you should be able to do `import torch` in Python.
