@@ -36,11 +36,13 @@ Please add your name, affiliation (lab, university) and webpage, if applicable, 
 
 ----
 
-[] <br> 
-Likes:  <br>
-Dislikes: <br>
-Hobbies: 
+[Lucy Lai](https://lucy-lai.com/) <br>
+PhD Student, Gershman Lab, Harvard <br>
+Likes: motor control, transfer learning, inference<br>
+Dislikes: slow walkers <br>
+Hobbies: running, piano, coffee<br>
 <br>
+
 
 ----
 
