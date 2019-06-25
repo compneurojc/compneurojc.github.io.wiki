@@ -30,7 +30,7 @@ Hobbies:
 ----
 
 
-# Participants 
+# Members 
 
 Please add your name, affiliation (lab, university) and webpage, if applicable, here. (And by 'likes' we partly mean your research.)
 
