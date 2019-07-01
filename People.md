@@ -46,6 +46,16 @@ Hobbies: running, piano, coffee<br>
 
 ----
 
+<img width="120" align="left" hspace="10" src="https://avatars3.githubusercontent.com/u/12284191?v=3&s=460">
+
+[Parnian Barekatain <br>
+Research Affiliate, Fiete Lab, MIT <br>
+Likes: anything intellectually interesting, random facts, physics, neuroscience <br>
+Dislikes: anything is boring <br>
+Hobbies: Random walk, making generative art<br>
+<br>
+
+----
 
 # Faculty 
 
