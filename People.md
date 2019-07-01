@@ -8,6 +8,7 @@
 Please add your name, affiliation (lab, university) and webpage, if applicable, here. (And by 'likes' we partly mean your research.)
 
 ----
+<img width="120" align="left" hspace="10" src="https://avatars3.githubusercontent.com/u/12284191?v=3&s=460">
 
 [Sugandha Sharma (Su)](https://sugandhasharma.weebly.com/) <br>
 PhD Candidate, Fiete Lab, MIT <br>
@@ -43,10 +44,7 @@ Hobbies: running, piano, coffee<br>
 
 
 ----
-
-<img width="120" align="left" hspace="10" src="https://avatars3.githubusercontent.com/u/12284191?v=3&s=460">
-
-[Parnian Barekatain <br>
+Parnian Barekatain <br>
 Research Affiliate, Fiete Lab, MIT <br>
 Likes: anything intellectually interesting, random facts, physics, neuroscience <br>
 Dislikes: anything is boring <br>
