@@ -1,6 +1,5 @@
 #### June 26, 2019: By Ben Huh, Jennifer Hu and Peng Qian
 ## Recurrent neural networks tutorial (vanilla RNNs & LSTMS)
-https://github.com/jennhu/rnn-tutorial
 
 ### Setup Instructions:
 Please bring your laptops with the following installed before coming to the tutorial:
