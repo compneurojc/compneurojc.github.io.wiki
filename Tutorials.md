@@ -1,5 +1,6 @@
 #### June 26, 2019: By Ben Huh, Jennifer Hu and Peng Qian
-## Backpropagation through time in Recurrent neural networks (vanilla RNNs & LSTMS)
+## Recurrent neural networks tutorial (vanilla RNNs & LSTMS)
+https://github.com/jennhu/rnn-tutorial
 
 ### Setup Instructions:
 Please bring your laptops with the following installed before coming to the tutorial:
@@ -7,7 +8,7 @@ Please bring your laptops with the following installed before coming to the tuto
 1. Jupyter notebook: follow instructions at https://jupyter.org/install to install Jupyter notebook. Note that as mentioned on this page, you can also install both Jupyter notebook and Python using Anaconda.
 1. Python: download from https://www.python.org/downloads/ if you are not installing using Anaconda.
 1. PyTorch: follow instructions at https://pytorch.org/ to install PyTorch. Once installed, you should be able to do `import torch` in Python.
-
+1. Download the repo: `git clone https://github.com/jennhu/rnn-tutorial.git`
 ### Tutorial materials
 [Github link](https://github.com/jennhu/rnn-tutorial)
 ***
