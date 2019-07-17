@@ -1,3 +1,10 @@
+#### July 17, 2019: By Alex Lew
+## Probabilistic Programming Languages
+
+### Setup Instructions and Tutorial materials
+[Github link](https://github.com/probcomp/gen-quickstart)
+***
+
 #### June 26, 2019: By Ben Huh, Jennifer Hu and Peng Qian
 ## Recurrent neural networks tutorial (vanilla RNNs & LSTMS)
 
