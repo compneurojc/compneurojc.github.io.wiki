@@ -1,3 +1,10 @@
+#### August 7, 2019: By Eli Pollock
+## Training RNNs using FORCE
+
+### Setup Instructions and Tutorial materials
+
+***
+
 #### July 17, 2019: By Alex Lew
 ## Probabilistic Programming Languages
 
