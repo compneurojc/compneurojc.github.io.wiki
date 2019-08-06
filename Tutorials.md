@@ -1,5 +1,5 @@
 #### August 7, 2019: By Eli Pollock
-## Training RNNs using FORCE
+## Training RNNs using full-FORCE learning
 
 #### Setup Instructions and Tutorial materials
 [Github link](https://github.com/elipollock/fullforce_tutorial)
