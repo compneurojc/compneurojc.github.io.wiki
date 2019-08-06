@@ -1,14 +1,14 @@
 #### August 7, 2019: By Eli Pollock
 ## Training RNNs using FORCE
 
-### Setup Instructions and Tutorial materials
-
+#### Setup Instructions and Tutorial materials
+[Github link](https://github.com/elipollock/fullforce_tutorial)
 ***
 
 #### July 17, 2019: By Alex Lew
 ## Probabilistic Programming Languages
 
-### Setup Instructions and Tutorial materials
+#### Setup Instructions and Tutorial materials
 [Github link](https://github.com/probcomp/gen-quickstart)
 ***
 
