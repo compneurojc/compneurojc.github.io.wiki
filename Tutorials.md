@@ -1,3 +1,10 @@
+#### August 21, 2019: By Martin Schrimpf
+## Deep Networks and Pytorch
+
+#### Setup Instructions and Tutorial materials
+[Github link](https://github.com/mschrimpf/pytorch_tutorial)
+***
+
 #### August 7, 2019: By Eli Pollock
 ## Training RNNs using full-FORCE learning
 
