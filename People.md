@@ -46,7 +46,7 @@ Hobbies: running, piano, coffee<br>
 ----
 Parnian Barekatain <br>
 Research Affiliate, Fiete Lab, MIT <br>
-Likes: anything intellectually interesting, random facts, physics, neuroscience <br>
+Likes: RL, neuroscience <br>
 Dislikes: anything is boring <br>
 Hobbies: Random walk, making generative art<br>
 <br>
